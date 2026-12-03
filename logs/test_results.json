@@ -1,0 +1,41 @@
+{
+  "simple_cnn.keras": {
+    "test_accuracy": 0.7331,
+    "confusion_matrix": [
+      [
+        1882,
+        617
+      ],
+      [
+        717,
+        1783
+      ]
+    ]
+  },
+  "deeper_cnn.keras": {
+    "test_accuracy": 0.8476,
+    "confusion_matrix": [
+      [
+        2141,
+        358
+      ],
+      [
+        404,
+        2096
+      ]
+    ]
+  },
+  "optimized_cnn.keras": {
+    "test_accuracy": 0.8676,
+    "confusion_matrix": [
+      [
+        1990,
+        509
+      ],
+      [
+        153,
+        2347
+      ]
+    ]
+  }
+}

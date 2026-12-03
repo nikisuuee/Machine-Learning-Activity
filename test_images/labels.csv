@@ -1,0 +1,11 @@
+file,expected_label,source
+test_sample_01.jpg,Cat,data\test\cats\cat_01327.jpg
+test_sample_02.jpg,Dog,data\test\dogs\dog_02194.jpg
+test_sample_03.jpg,Cat,data\test\cats\cat_00617.jpg
+test_sample_04.jpg,Dog,data\test\dogs\dog_00385.jpg
+test_sample_05.jpg,Cat,data\test\cats\cat_01618.jpg
+test_sample_06.jpg,Dog,data\test\dogs\dog_01497.jpg
+test_sample_07.jpg,Cat,data\test\cats\cat_00197.jpg
+test_sample_08.jpg,Dog,data\test\dogs\dog_02387.jpg
+test_sample_09.jpg,Cat,data\test\cats\cat_00296.jpg
+test_sample_10.jpg,Dog,data\test\dogs\dog_00237.jpg

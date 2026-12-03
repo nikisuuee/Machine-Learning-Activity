@@ -1,0 +1,29 @@
+{
+  "simple_cnn": {
+    "model": "simple_cnn.keras",
+    "epochs_run": 10,
+    "train_accuracy": 0.9924,
+    "train_loss": 0.0306,
+    "val_accuracy": 0.7132,
+    "val_loss": 1.6362,
+    "params": 7392449
+  },
+  "deeper_cnn": {
+    "model": "deeper_cnn.keras",
+    "epochs_run": 15,
+    "train_accuracy": 0.9851,
+    "train_loss": 0.0437,
+    "val_accuracy": 0.8437,
+    "val_loss": 0.6507,
+    "params": 4583233
+  },
+  "optimized_cnn": {
+    "model": "optimized_cnn.keras",
+    "epochs_run": 25,
+    "train_accuracy": 0.8599,
+    "train_loss": 0.3181,
+    "val_accuracy": 0.864,
+    "val_loss": 0.3154,
+    "params": 455905
+  }
+}
