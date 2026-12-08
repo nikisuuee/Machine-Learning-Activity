@@ -13,7 +13,7 @@ from tensorflow import keras
 
 MODELS_DIR = "models"
 MODEL_FILES = ["simple_cnn.keras", "deeper_cnn.keras", "optimized_cnn.keras"]
-TEST_IMAGES_DIR = "test_images"
+
 
 # Class order comes from training (alphabetical folder names: cats=0, dogs=1)
 class_names = ["cats", "dogs"]
@@ -51,10 +51,7 @@ def predict(image, model_name):
     return probs, summary
 
 
-examples = None
-if os.path.isdir(TEST_IMAGES_DIR):
-    files = sorted(f for f in os.listdir(TEST_IMAGES_DIR) if f.lower().endswith((".jpg", ".jpeg", ".png")))
-    examples = [[os.path.join(TEST_IMAGES_DIR, f), available[-1]] for f in files] or None
+
 
 demo = gr.Interface(
     fn=predict,
@@ -68,7 +65,7 @@ demo = gr.Interface(
     ],
     title="Cat vs Dog Classifier - Laboratory 3",
     description="Compare simple_cnn, deeper_cnn and optimized_cnn on your own images.",
-    examples=examples,
+
     flagging_mode="never",
 )
 
